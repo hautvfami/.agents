@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Asset Pipeline"
+  short_description: "Generate consistent transparent game assets"
+  default_prompt: "Use $game-asset-pipeline to create a consistent transparent asset sheet and export engine-ready individual assets."
